@@ -1,0 +1,7 @@
+# Local study environment. Databricks runtimes already include PySpark and Delta Lake.
+# Pin a Spark 4.x line compatible with delta-spark 4.x. Spark 3.5 + a matching
+# delta-spark 3.x release also works for these examples.
+pyspark>=3.5.0,<4.3.0
+delta-spark>=3.2.0,<5.0.0
+pandas>=2.0.0,<3.0.0
+pyarrow>=14.0.0
